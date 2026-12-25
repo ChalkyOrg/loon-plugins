@@ -1,0 +1,31 @@
+{
+  "name": "loon-plugins",
+  "owner": {
+    "name": "Chalky",
+    "url": "https://loonapp.fr"
+  },
+  "metadata": {
+    "description": "Plugins Claude de Loon (loonapp.fr)"
+  },
+  "plugins": [
+    {
+      "name": "loon",
+      "source": "./plugins/loon",
+      "description": "Assistant Booking & Release de Loon : trouver des salles et festivals, écrire et suivre les mails de démarchage, relances, dates, tournées, base presse et campagnes — avec ton propre compte Loon.",
+      "version": "0.1.6",
+      "author": {
+        "name": "Chalky",
+        "url": "https://loonapp.fr"
+      },
+      "homepage": "https://loonapp.fr",
+      "keywords": [
+        "loon",
+        "booking",
+        "release",
+        "musique",
+        "démarchage",
+        "presse"
+      ]
+    }
+  ]
+}

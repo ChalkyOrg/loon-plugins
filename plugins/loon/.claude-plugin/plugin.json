@@ -1,0 +1,19 @@
+{
+  "name": "loon",
+  "version": "0.1.6",
+  "description": "Assistant Booking & Release de Loon : trouver des salles et festivals, écrire et suivre les mails de démarchage, relances, dates, tournées, base presse et campagnes — avec ton propre compte Loon.",
+  "author": {
+    "name": "Chalky",
+    "url": "https://loonapp.fr"
+  },
+  "homepage": "https://loonapp.fr",
+  "repository": "https://github.com/ChalkyOrg/loon-plugins",
+  "keywords": [
+    "loon",
+    "booking",
+    "release",
+    "musique",
+    "démarchage",
+    "presse"
+  ]
+}
